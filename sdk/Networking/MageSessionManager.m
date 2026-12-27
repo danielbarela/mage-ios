@@ -4,7 +4,6 @@
 //
 
 #import "MageSessionManager.h"
-#import "NSString+Contains.h"
 #import "SessionTaskQueue.h"
 #import "MAGE-Swift.h"
 

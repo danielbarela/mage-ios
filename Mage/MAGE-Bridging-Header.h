@@ -19,7 +19,6 @@
 #import "MagicalRecord+MAGE.h"
 #import "MageOfflineObservationManager.h"
 #import "SettingsTableViewController.h"
-#import "NSDate+display.h"
 #import "ExternalDevice.h"
 #import "MageSessionManager.h"
 #import "MapSettings.h"

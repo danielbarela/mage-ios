@@ -8,7 +8,6 @@
 
 #import "IdpAuthentication.h"
 #import "MageSessionManager.h"
-#import "NSDate+Iso8601.h"
 #import "MagicalRecord+MAGE.h"
 #import "StoredPassword.h"
 #import "MAGE-Swift.h"

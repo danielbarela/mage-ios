@@ -6,7 +6,6 @@
 #import "ServerAuthentication.h"
 #import "StoredPassword.h"
 #import "MageSessionManager.h"
-#import "NSDate+Iso8601.h"
 #import "MAGE-Swift.h"
 
 @interface ServerAuthentication()
