@@ -48,7 +48,7 @@ extension UIColor {
         return nil
     }
     
-    public func hex() -> String {
+    @objc public func hex() -> String {
         let components = self.cgColor.components
         if (self.cgColor.numberOfComponents == 4) {
             let r: CGFloat = components?[0] ?? 0.0

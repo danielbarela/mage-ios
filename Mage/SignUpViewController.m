@@ -15,7 +15,6 @@
 #import "NBAsYouTypeFormatter.h"
 #import "ServerAuthentication.h"
 #import "DBZxcvbn.h"
-#import "UIColor+Hex.h"
 #import "MAGE-Swift.h"
 
 @interface SignUpViewController () <UITextFieldDelegate>

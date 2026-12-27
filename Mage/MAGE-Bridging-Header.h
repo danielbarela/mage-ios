@@ -39,7 +39,6 @@
 #import "GeometryEditMapDelegate.h"
 #import "MapSettingsCoordinator.h"
 #import "SettingsViewController.h"
-#import "UINavigationItem+Subtitle.h"
 #import "ObservationTableHeaderView.h"
 #import "StaticPointAnnotation.h"
 

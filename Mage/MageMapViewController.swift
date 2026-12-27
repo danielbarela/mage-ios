@@ -61,9 +61,9 @@ class MageMapViewController: UIViewController {
             return
         }
         if !MageFilter.getFilterString().isEmpty || !MageFilter.getLocationFilterString().isEmpty {
-            self.navigationItem.setTitle(event.name, subtitle: "Showing filtered results.", scheme: scheme)
+            self.navigationItem.setTitle(event.name ?? "", subtitle: "Showing filtered results.", scheme: scheme)
         } else {
-            self.navigationItem.setTitle(event.name, subtitle: nil, scheme: scheme)
+            self.navigationItem.setTitle(event.name ?? "", subtitle: nil, scheme: scheme)
         }
     }
     

@@ -18,7 +18,6 @@
 #import "MageSessionManager.h"
 #import "AppDelegate.h"
 #import "Authentication.h"
-#import "UIColor+Hex.h"
 #import "MAGE-Swift.h"
 
 @interface AuthenticationCoordinator() <LoginDelegate, DisclaimerDelegate, SignupDelegate, IDPButtonDelegate>

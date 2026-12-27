@@ -5,7 +5,7 @@
 //
 
 #import "KeyboardConstraint.h"
-#import "UIResponder+FirstResponder.h"
+#import "MAGE-Swift.h"
 
 @implementation KeyboardConstraint
 

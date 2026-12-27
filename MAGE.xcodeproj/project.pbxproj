@@ -48,7 +48,7 @@
 		2F320B701BEBB90300C7F66C /* SignUpViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F320B6F1BEBB90300C7F66C /* SignUpViewController.m */; };
 		2F38DF1722B942C800485DA4 /* LdapLoginView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F38DF1622B942C800485DA4 /* LdapLoginView.m */; };
 		2F38DF1E22B957C300485DA4 /* ldap-authView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2F38DF1D22B957C300485DA4 /* ldap-authView.xib */; };
-		2F3B20CE25FA69950063A940 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F3B20CD25FA69950063A940 /* UIColor+Hex.m */; };
+		2F3B20CE25FA69950063A940 /* UIColor+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3B20CD25FA69950063A940 /* UIColor+Hex.swift */; };
 		2F3C9EE02B179E8F00FF5570 /* HasMapSearchMixin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3C9EDF2B179E8F00FF5570 /* HasMapSearchMixin.swift */; };
 		2F42586F2B51F05B00BF83B1 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F42586E2B51F05B00BF83B1 /* Settings.swift */; };
 		2F4E109A220CA195001C9F12 /* AttributionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2F4E1099220CA195001C9F12 /* AttributionCell.xib */; };
@@ -77,7 +77,7 @@
 		2F99EC211E2982E700E0CBB6 /* MageFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F99EC201E2982E700E0CBB6 /* MageFilter.swift */; };
 		2F9B48DE1ED3BCC1001D07AB /* MageOfflineObservationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F9B48DD1ED3BCC1001D07AB /* MageOfflineObservationManager.m */; };
 		2F9F43A41CE4F68400D99AAF /* TimeFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9F43A31CE4F68400D99AAF /* TimeFilter.swift */; };
-		2F9F43AB1CE5050400D99AAF /* UINavigationItem+Subtitle.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.m */; };
+		2F9F43AB1CE5050400D99AAF /* UINavigationItem+Subtitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.swift */; };
 		2FA70A9F1A03F2CA00243F4A /* MapSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FA70A9E1A03F2CA00243F4A /* MapSettings.m */; };
 		2FAC84A72B50584B00FCAB37 /* SearchMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAC84A62B50584B00FCAB37 /* SearchMapView.swift */; };
 		2FAC84A92B505A9800FCAB37 /* SearchMapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAC84A82B505A9800FCAB37 /* SearchMapViewController.swift */; };
@@ -86,12 +86,12 @@
 		2FB41CE41DC79C8F005C18F9 /* ObservationFilterTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB41CE31DC79C8F005C18F9 /* ObservationFilterTableViewController.swift */; };
 		2FC8BBBE2602538300F73B0E /* AuthenticationCoordinator_Server5.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FC8BBBD2602538300F73B0E /* AuthenticationCoordinator_Server5.m */; };
 		2FCD7B0524F8084C0073D6F7 /* MoreTableViewDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FCD7B0424F8084C0073D6F7 /* MoreTableViewDelegate.swift */; };
-		2FCDC35322C27B9C004189AD /* UIColor+Adjust.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FCDC35222C27B9C004189AD /* UIColor+Adjust.m */; };
+		2FCDC35322C27B9C004189AD /* UIColor+Adjust.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FCDC35222C27B9C004189AD /* UIColor+Adjust.swift */; };
 		2FCDC35622C2866A004189AD /* AuthenticationButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FCDC35522C2866A004189AD /* AuthenticationButton.m */; };
 		2FCDC35822C2888C004189AD /* AuthenticationButton.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2FCDC35722C2888C004189AD /* AuthenticationButton.xib */; };
 		2FD8537A1BE1571C00602CEA /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2FD853791BE1571C00602CEA /* Roboto-Medium.ttf */; };
-		2FD9103C1D2421B600CFE797 /* UIImage+Thumbnail.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.m */; };
-		2FF4670C1A12798C00BA8357 /* CALayer+IB.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FF4670B1A12798C00BA8357 /* CALayer+IB.m */; };
+		2FD9103C1D2421B600CFE797 /* UIImage+Thumbnail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.swift */; };
+		2FF4670C1A12798C00BA8357 /* CALayer+IB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF4670B1A12798C00BA8357 /* CALayer+IB.swift */; };
 		2FF4670F1A12B06600BA8357 /* OfflineMapTableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FF4670E1A12B06600BA8357 /* OfflineMapTableViewController.m */; };
 		2FF74A4D1BEBFAD900416090 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2FF74A4C1BEBFAD900416090 /* WebKit.framework */; };
 		2FFBCA1119DB43F40033132F /* MapViewController_iPad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FFBCA1019DB43F40033132F /* MapViewController_iPad.swift */; };
@@ -348,9 +348,8 @@
 		F76A02742FE49D0300CDBA4F /* Persistence in Frameworks */ = {isa = PBXBuildFile; productRef = F76A02732FE49D0300CDBA4F /* Persistence */; };
 		F76A02772FE49F4400CDBA4F /* MagicalRecordPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F76A02762FE49F4400CDBA4F /* MagicalRecordPersistence.swift */; };
 		F76A15BF1A93C35400F2BDF1 /* KeyboardConstraint.m in Sources */ = {isa = PBXBuildFile; fileRef = F76A15BE1A93C35400F2BDF1 /* KeyboardConstraint.m */; };
-		F76A15C21A93F56300F2BDF1 /* UIResponder+FirstResponder.m in Sources */ = {isa = PBXBuildFile; fileRef = F76A15C11A93F56300F2BDF1 /* UIResponder+FirstResponder.m */; };
 		F76A15C41A9402A400F2BDF1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F76A15C31A9402A400F2BDF1 /* LaunchScreen.storyboard */; };
-		F76A15D31A96536700F2BDF1 /* UIImageView+IB.m in Sources */ = {isa = PBXBuildFile; fileRef = F76A15D21A96536700F2BDF1 /* UIImageView+IB.m */; };
+		F76A15D31A96536700F2BDF1 /* UIImageView+IB.swift in Sources */ = {isa = PBXBuildFile; fileRef = F76A15D21A96536700F2BDF1 /* UIImageView+IB.swift */; };
 		F76B4A7028E61E720012BF4F /* CHANGELOG.md in Resources */ = {isa = PBXBuildFile; fileRef = F76B4A6F28E61E710012BF4F /* CHANGELOG.md */; };
 		F76BB96825E6BB54004CFB97 /* MultiDropdownFieldViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F76BB96725E6BB54004CFB97 /* MultiDropdownFieldViewTests.swift */; };
 		F76BB9F725ED8195004CFB97 /* oneFormRestricted.json in Resources */ = {isa = PBXBuildFile; fileRef = F76BB9F625ED8195004CFB97 /* oneFormRestricted.json */; };
@@ -540,7 +539,7 @@
 		F7E0309E2FC9D2B00042A671 /* GARS in Frameworks */ = {isa = PBXBuildFile; productRef = F7E0309D2FC9D2B00042A671 /* GARS */; };
 		F7E0380C1992948A007CCF6C /* AttachmentCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E0380B1992948A007CCF6C /* AttachmentCell.swift */; };
 		F7E066892FC9CFE1008C876C /* GeoPackage in Frameworks */ = {isa = PBXBuildFile; productRef = F7E066882FC9CFE1008C876C /* GeoPackage */; };
-		F7E2970F1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m in Sources */ = {isa = PBXBuildFile; fileRef = F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m */; };
+		F7E2970F1A8D0E3D000F62C6 /* UIBarButtonItem+IB.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.swift */; };
 		F7E2DF0725672C6900CD2ABA /* UIApplicationTopController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E2DF0625672C6900CD2ABA /* UIApplicationTopController.swift */; };
 		F7E2DF0B2575A13200CD2ABA /* ObservationEditCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E2DF0A2575A13200CD2ABA /* ObservationEditCoordinatorTests.swift */; };
 		F7E2DF1725768CD100CD2ABA /* ObservationEditCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E2DF1625768CD100CD2ABA /* ObservationEditCoordinator.swift */; };
@@ -724,8 +723,7 @@
 		2F38DF1522B942C800485DA4 /* LdapLoginView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LdapLoginView.h; sourceTree = "<group>"; };
 		2F38DF1622B942C800485DA4 /* LdapLoginView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LdapLoginView.m; sourceTree = "<group>"; };
 		2F38DF1D22B957C300485DA4 /* ldap-authView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = "ldap-authView.xib"; sourceTree = "<group>"; };
-		2F3B20CC25FA69950063A940 /* UIColor+Hex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIColor+Hex.h"; sourceTree = "<group>"; };
-		2F3B20CD25FA69950063A940 /* UIColor+Hex.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Hex.m"; sourceTree = "<group>"; };
+		2F3B20CD25FA69950063A940 /* UIColor+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Hex.swift"; sourceTree = "<group>"; };
 		2F3C9EDF2B179E8F00FF5570 /* HasMapSearchMixin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HasMapSearchMixin.swift; sourceTree = "<group>"; };
 		2F42586E2B51F05B00BF83B1 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
 		2F4E1099220CA195001C9F12 /* AttributionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AttributionCell.xib; sourceTree = "<group>"; };
@@ -769,8 +767,7 @@
 		2F9B48DC1ED3BCC1001D07AB /* MageOfflineObservationManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MageOfflineObservationManager.h; sourceTree = "<group>"; };
 		2F9B48DD1ED3BCC1001D07AB /* MageOfflineObservationManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MageOfflineObservationManager.m; sourceTree = "<group>"; };
 		2F9F43A31CE4F68400D99AAF /* TimeFilter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TimeFilter.swift; sourceTree = "<group>"; };
-		2F9F43A91CE5050400D99AAF /* UINavigationItem+Subtitle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UINavigationItem+Subtitle.h"; sourceTree = "<group>"; };
-		2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UINavigationItem+Subtitle.m"; sourceTree = "<group>"; };
+		2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UINavigationItem+Subtitle.swift"; sourceTree = "<group>"; };
 		2FA70A9D1A03F2CA00243F4A /* MapSettings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MapSettings.h; sourceTree = "<group>"; };
 		2FA70A9E1A03F2CA00243F4A /* MapSettings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MapSettings.m; sourceTree = "<group>"; };
 		2FAC84A62B50584B00FCAB37 /* SearchMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchMapView.swift; sourceTree = "<group>"; };
@@ -781,17 +778,14 @@
 		2FC8BB8C2602421400F73B0E /* AuthenticationCoordinator_Server5.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthenticationCoordinator_Server5.h; sourceTree = "<group>"; };
 		2FC8BBBD2602538300F73B0E /* AuthenticationCoordinator_Server5.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AuthenticationCoordinator_Server5.m; sourceTree = "<group>"; };
 		2FCD7B0424F8084C0073D6F7 /* MoreTableViewDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreTableViewDelegate.swift; sourceTree = "<group>"; };
-		2FCDC35122C27B9C004189AD /* UIColor+Adjust.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIColor+Adjust.h"; sourceTree = "<group>"; };
-		2FCDC35222C27B9C004189AD /* UIColor+Adjust.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Adjust.m"; sourceTree = "<group>"; };
+		2FCDC35222C27B9C004189AD /* UIColor+Adjust.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Adjust.swift"; sourceTree = "<group>"; };
 		2FCDC35422C2866A004189AD /* AuthenticationButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthenticationButton.h; sourceTree = "<group>"; };
 		2FCDC35522C2866A004189AD /* AuthenticationButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthenticationButton.m; sourceTree = "<group>"; };
 		2FCDC35722C2888C004189AD /* AuthenticationButton.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AuthenticationButton.xib; sourceTree = "<group>"; };
 		2FD37EC71DF0AC1700429653 /* MAGE.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = MAGE.entitlements; path = ../Mage/MAGE.entitlements; sourceTree = "<group>"; };
 		2FD853791BE1571C00602CEA /* Roboto-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Roboto-Medium.ttf"; path = "Resources/Roboto-Medium.ttf"; sourceTree = "<group>"; };
-		2FD9103A1D2421B600CFE797 /* UIImage+Thumbnail.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+Thumbnail.h"; sourceTree = "<group>"; };
-		2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+Thumbnail.m"; sourceTree = "<group>"; };
-		2FF4670A1A12798C00BA8357 /* CALayer+IB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "CALayer+IB.h"; sourceTree = "<group>"; };
-		2FF4670B1A12798C00BA8357 /* CALayer+IB.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "CALayer+IB.m"; sourceTree = "<group>"; };
+		2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIImage+Thumbnail.swift"; sourceTree = "<group>"; };
+		2FF4670B1A12798C00BA8357 /* CALayer+IB.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CALayer+IB.swift"; sourceTree = "<group>"; };
 		2FF4670D1A12B06600BA8357 /* OfflineMapTableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OfflineMapTableViewController.h; sourceTree = "<group>"; };
 		2FF4670E1A12B06600BA8357 /* OfflineMapTableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OfflineMapTableViewController.m; sourceTree = "<group>"; };
 		2FF74A4C1BEBFAD900416090 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
@@ -1093,11 +1087,8 @@
 		F76A02762FE49F4400CDBA4F /* MagicalRecordPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicalRecordPersistence.swift; sourceTree = "<group>"; };
 		F76A15BD1A93C35400F2BDF1 /* KeyboardConstraint.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KeyboardConstraint.h; sourceTree = "<group>"; };
 		F76A15BE1A93C35400F2BDF1 /* KeyboardConstraint.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KeyboardConstraint.m; sourceTree = "<group>"; };
-		F76A15C01A93F56300F2BDF1 /* UIResponder+FirstResponder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIResponder+FirstResponder.h"; sourceTree = "<group>"; };
-		F76A15C11A93F56300F2BDF1 /* UIResponder+FirstResponder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIResponder+FirstResponder.m"; sourceTree = "<group>"; };
 		F76A15C31A9402A400F2BDF1 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ../LaunchScreen.storyboard; sourceTree = "<group>"; };
-		F76A15D11A96536700F2BDF1 /* UIImageView+IB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImageView+IB.h"; sourceTree = "<group>"; };
-		F76A15D21A96536700F2BDF1 /* UIImageView+IB.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImageView+IB.m"; sourceTree = "<group>"; };
+		F76A15D21A96536700F2BDF1 /* UIImageView+IB.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIImageView+IB.swift"; sourceTree = "<group>"; };
 		F76B4A6F28E61E710012BF4F /* CHANGELOG.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
 		F76BB96725E6BB54004CFB97 /* MultiDropdownFieldViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiDropdownFieldViewTests.swift; sourceTree = "<group>"; };
 		F76BB9F625ED8195004CFB97 /* oneFormRestricted.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = oneFormRestricted.json; sourceTree = "<group>"; };
@@ -1308,8 +1299,7 @@
 		F7DDF46E2748023A00689550 /* ObservationImageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationImageTests.swift; sourceTree = "<group>"; };
 		F7DEF91C1912A6940026B9D0 /* preferences.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = preferences.plist; sourceTree = "<group>"; };
 		F7E0380B1992948A007CCF6C /* AttachmentCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AttachmentCell.swift; sourceTree = "<group>"; };
-		F7E2970D1A8D0E3D000F62C6 /* UIBarButtonItem+IB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIBarButtonItem+IB.h"; sourceTree = "<group>"; };
-		F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIBarButtonItem+IB.m"; sourceTree = "<group>"; };
+		F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIBarButtonItem+IB.swift"; sourceTree = "<group>"; };
 		F7E2DF0625672C6900CD2ABA /* UIApplicationTopController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIApplicationTopController.swift; sourceTree = "<group>"; };
 		F7E2DF0A2575A13200CD2ABA /* ObservationEditCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationEditCoordinatorTests.swift; sourceTree = "<group>"; };
 		F7E2DF1625768CD100CD2ABA /* ObservationEditCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationEditCoordinator.swift; sourceTree = "<group>"; };
@@ -1712,23 +1702,14 @@
 		2FF467091A12794000BA8357 /* Categories */ = {
 			isa = PBXGroup;
 			children = (
-				2FF4670A1A12798C00BA8357 /* CALayer+IB.h */,
-				2FF4670B1A12798C00BA8357 /* CALayer+IB.m */,
+				2FF4670B1A12798C00BA8357 /* CALayer+IB.swift */,
 				F795ED0424B8DFB80028FBFC /* LocationUtilities.swift */,
-				F7E2970D1A8D0E3D000F62C6 /* UIBarButtonItem+IB.h */,
-				F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m */,
-				2FCDC35122C27B9C004189AD /* UIColor+Adjust.h */,
-				2FCDC35222C27B9C004189AD /* UIColor+Adjust.m */,
-				2F3B20CC25FA69950063A940 /* UIColor+Hex.h */,
-				2F3B20CD25FA69950063A940 /* UIColor+Hex.m */,
-				2FD9103A1D2421B600CFE797 /* UIImage+Thumbnail.h */,
-				2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.m */,
-				F76A15D11A96536700F2BDF1 /* UIImageView+IB.h */,
-				F76A15D21A96536700F2BDF1 /* UIImageView+IB.m */,
-				2F9F43A91CE5050400D99AAF /* UINavigationItem+Subtitle.h */,
-				2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.m */,
-				F76A15C01A93F56300F2BDF1 /* UIResponder+FirstResponder.h */,
-				F76A15C11A93F56300F2BDF1 /* UIResponder+FirstResponder.m */,
+				F7E2970E1A8D0E3D000F62C6 /* UIBarButtonItem+IB.swift */,
+				2FCDC35222C27B9C004189AD /* UIColor+Adjust.swift */,
+				2F3B20CD25FA69950063A940 /* UIColor+Hex.swift */,
+				2FD9103B1D2421B600CFE797 /* UIImage+Thumbnail.swift */,
+				F76A15D21A96536700F2BDF1 /* UIImageView+IB.swift */,
+				2F9F43AA1CE5050400D99AAF /* UINavigationItem+Subtitle.swift */,
 			);
 			name = Categories;
 			sourceTree = "<group>";
@@ -3599,7 +3580,7 @@
 				F7F9122524803F5500C068B6 /* CheckboxFieldView.swift in Sources */,
 				F795ED0724B8F15D0028FBFC /* UserViewController.swift in Sources */,
 				F72D43272694B60300F9AC3B /* GeometrySerializer.swift in Sources */,
-				2F3B20CE25FA69950063A940 /* UIColor+Hex.m in Sources */,
+				2F3B20CE25FA69950063A940 /* UIColor+Hex.swift in Sources */,
 				F72D42DB2694B60300F9AC3B /* Authentication.m in Sources */,
 				04ED964E1EB8D09C00B6AD8D /* MapObservationManager.m in Sources */,
 				F79D2940282AC907008FD45E /* EventContentView.swift in Sources */,
@@ -3636,7 +3617,7 @@
 				F739EFE51AA64F19003A6E4B /* EventTableDataSource.swift in Sources */,
 				F7F2EDAF1F2659510083CD88 /* LocationFilterTableViewController.swift in Sources */,
 				F71B34B61F424DC7001D120A /* AudioRecorderViewController.m in Sources */,
-				2F9F43AB1CE5050400D99AAF /* UINavigationItem+Subtitle.m in Sources */,
+				2F9F43AB1CE5050400D99AAF /* UINavigationItem+Subtitle.swift in Sources */,
 				F7DBBAF523D8B7050052D86C /* ObservationServicesSettingsTableViewController.m in Sources */,
 				F721B3661913E61B00F1CAB4 /* ValuePickerTableViewController.m in Sources */,
 				F781609E273EE1A50055B5D2 /* ObjC.m in Sources */,
@@ -3756,7 +3737,7 @@
 				F7AC803626E7E366004B944D /* MageSplitViewController.swift in Sources */,
 				F7EBAEBF2762400800650F4F /* MapNotifications.swift in Sources */,
 				F7F8B4B926D4319300DACCC7 /* UIViewExtensions.swift in Sources */,
-				2FF4670C1A12798C00BA8357 /* CALayer+IB.m in Sources */,
+				2FF4670C1A12798C00BA8357 /* CALayer+IB.swift in Sources */,
 				F725E8EA3050B58600C8DC3B /* RefreshLayersUseCase.swift in Sources */,
 				F75BF90D272762BC00D913D2 /* ThemeTableViewController.swift in Sources */,
 				F7679E5030238A0D009A84BD /* AttachmentCollectionDataStore.swift in Sources */,
@@ -3767,7 +3748,6 @@
 				F76EB1E0247C14DA0089F3AC /* FieldKey.swift in Sources */,
 				F72D43292694B60300F9AC3B /* AttachmentPushService.m in Sources */,
 				F72D43092694B60300F9AC3B /* AttachmentRoutes.m in Sources */,
-				F76A15C21A93F56300F2BDF1 /* UIResponder+FirstResponder.m in Sources */,
 				F7331D1326541C2300D645AC /* ColorPickerViewController.swift in Sources */,
 				F7EBAEB82760F62000650F4F /* MainMageMapView.swift in Sources */,
 				F72D432A2694B60300F9AC3B /* ObservationCD.swift in Sources */,
@@ -3794,14 +3774,14 @@
 				F7929C7623C66CD000396D11 /* BaseMapOverlay.swift in Sources */,
 				F7641CE4276D423A006225BA /* CanCreateObservation.swift in Sources */,
 				F76949161AA6436000CB680B /* EventChooserController.swift in Sources */,
-				2FD9103C1D2421B600CFE797 /* UIImage+Thumbnail.m in Sources */,
+				2FD9103C1D2421B600CFE797 /* UIImage+Thumbnail.swift in Sources */,
 				F738871D258BA22500EDA036 /* UIButtonInsets.swift in Sources */,
 				F74BDAD1302D197800F3E499 /* TokenAPISessionImpl.swift in Sources */,
 				2F81C4271C692F86006897E7 /* AttributionTableViewCell.m in Sources */,
 				F7D43BDC269E0DF900561A8F /* FeatureBottomSheetView.swift in Sources */,
 				F78D578B27B46F49003594D3 /* FeedsMap.swift in Sources */,
 				F778224B2146C8B400850815 /* LocationDisplayTableViewController.m in Sources */,
-				F76A15D31A96536700F2BDF1 /* UIImageView+IB.m in Sources */,
+				F76A15D31A96536700F2BDF1 /* UIImageView+IB.swift in Sources */,
 				8474FD9D26FB8C410041891A /* ContactInfo.swift in Sources */,
 				F7C01CD026619DEC002D7684 /* ObservationCompactView.swift in Sources */,
 				2FFDDB0919D5D7530012C6A7 /* MageSideBarController.swift in Sources */,
@@ -3866,7 +3846,7 @@
 				F730B94B2683D273004AD64A /* CardHeader.swift in Sources */,
 				F714D5F11A5C832F00B096A7 /* MediaViewController.m in Sources */,
 				F7388708258A8D0900EDA036 /* ObservationViewCardCollectionViewController.swift in Sources */,
-				2FCDC35322C27B9C004189AD /* UIColor+Adjust.m in Sources */,
+				2FCDC35322C27B9C004189AD /* UIColor+Adjust.swift in Sources */,
 				F7467B7C209A2F0B00EABA63 /* OrView.m in Sources */,
 				F7ECDC9A27A5A37200D0AF92 /* GeoPackageLayerMap.swift in Sources */,
 				F73607D926F542A8008CF824 /* UIImageCollectionViewCell.swift in Sources */,
@@ -3912,7 +3892,7 @@
 				F7E40A6826939B4100E50E26 /* UserSummaryView.swift in Sources */,
 				046877FB1C6D121400967470 /* CacheOverlayUpdate.m in Sources */,
 				F7A8C1C91E953FAA005E3CCA /* Observation+Section.swift in Sources */,
-				F7E2970F1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m in Sources */,
+				F7E2970F1A8D0E3D000F62C6 /* UIBarButtonItem+IB.swift in Sources */,
 				F7F475F725BF5348006634F7 /* PassThroughStackView.swift in Sources */,
 				F7C3DBA0207FECEB00154281 /* LocalLoginView.m in Sources */,
 				F72D43162694B60300F9AC3B /* GeometryDeserializer.swift in Sources */,

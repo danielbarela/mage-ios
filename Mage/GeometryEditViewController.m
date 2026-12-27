@@ -15,7 +15,6 @@
 #import "MapAnnotationObservation.h"
 #import "MapShapePointAnnotationView.h"
 #import "ObservationShapeStyle.h"
-#import "UINavigationItem+Subtitle.h"
 #import "MapUtils.h"
 #import "AppDelegate.h"
 #import <PureLayout/PureLayout.h>

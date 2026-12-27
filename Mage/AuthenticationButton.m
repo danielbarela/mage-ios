@@ -7,7 +7,7 @@
 //
 
 #import "AuthenticationButton.h"
-#import "UIColor+Adjust.h"
+#import "MAGE-Swift.h"
 
 @import HexColors;
 

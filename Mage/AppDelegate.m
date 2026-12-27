@@ -7,7 +7,6 @@
 #import "AppDelegate.h"
 #import <CoreLocation/CoreLocation.h>
 #import <UserNotifications/UserNotifications.h>
-#import "UIImage+Thumbnail.h"
 #import "LoginViewController.h"
 #import <AFNetworking/AFNetworkActivityIndicatorManager.h>
 #import "MageSessionManager.h"
