@@ -7,7 +7,6 @@
 #import "SettingsTableViewController.h"
 #import "MAGE-Swift.h"
 #import "LocationService.h"
-#import "NSDate+display.h"
 #import "AppDelegate.h"
 #import "ChangePasswordViewController.h"
 #import "AuthenticationCoordinator.h"

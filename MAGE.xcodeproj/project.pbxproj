@@ -211,7 +211,6 @@
 		F72D42EC2694B60300F9AC3B /* Canary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D425A2694B60300F9AC3B /* Canary.swift */; };
 		F72D42ED2694B60300F9AC3B /* MagicalRecord+MAGE.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D425B2694B60300F9AC3B /* MagicalRecord+MAGE.m */; };
 		F72D42EE2694B60300F9AC3B /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D425E2694B60300F9AC3B /* User.swift */; };
-		F72D42EF2694B60300F9AC3B /* NSDate+display.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42612694B60300F9AC3B /* NSDate+display.m */; };
 		F72D42F22694B60300F9AC3B /* SessionTaskQueue.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D426F2694B60300F9AC3B /* SessionTaskQueue.m */; };
 		F72D42F32694B60300F9AC3B /* MageSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42702694B60300F9AC3B /* MageSessionManager.m */; };
 		F72D42F42694B60300F9AC3B /* SessionTask.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42722694B60300F9AC3B /* SessionTask.m */; };
@@ -230,7 +229,7 @@
 		F72D43062694B60300F9AC3B /* Server.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42922694B60300F9AC3B /* Server.swift */; };
 		F72D43072694B60300F9AC3B /* ObservationImportant.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42942694B60300F9AC3B /* ObservationImportant.swift */; };
 		F72D43092694B60300F9AC3B /* AttachmentRoutes.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42962694B60300F9AC3B /* AttachmentRoutes.m */; };
-		F72D430B2694B60300F9AC3B /* NSString+Contains.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42982694B60300F9AC3B /* NSString+Contains.m */; };
+		F72D430B2694B60300F9AC3B /* NSString+Contains.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42982694B60300F9AC3B /* NSString+Contains.swift */; };
 		F72D430E2694B60300F9AC3B /* ObservationRoutes.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D429D2694B60300F9AC3B /* ObservationRoutes.m */; };
 		F72D430F2694B60300F9AC3B /* UserUtility.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D429E2694B60300F9AC3B /* UserUtility.swift */; };
 		F72D43122694B60300F9AC3B /* MageServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42A42694B60300F9AC3B /* MageServer.swift */; };
@@ -241,7 +240,6 @@
 		F72D431B2694B60300F9AC3B /* Layer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42BD2694B60300F9AC3B /* Layer.swift */; };
 		F72D431D2694B60300F9AC3B /* StaticLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42BF2694B60300F9AC3B /* StaticLayer.swift */; };
 		F72D43202694B60300F9AC3B /* NotificationRequester.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42C22694B60300F9AC3B /* NotificationRequester.m */; };
-		F72D43232694B60300F9AC3B /* NSDate+Iso8601.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42C52694B60300F9AC3B /* NSDate+Iso8601.m */; };
 		F72D43272694B60300F9AC3B /* GeometrySerializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72D42C92694B60300F9AC3B /* GeometrySerializer.swift */; };
 		F72D43282694B60300F9AC3B /* preferences-sdk.plist in Resources */ = {isa = PBXBuildFile; fileRef = F72D42CA2694B60300F9AC3B /* preferences-sdk.plist */; };
 		F72D43292694B60300F9AC3B /* AttachmentPushService.m in Sources */ = {isa = PBXBuildFile; fileRef = F72D42CD2694B60300F9AC3B /* AttachmentPushService.m */; };
@@ -445,10 +443,11 @@
 		F79D2940282AC907008FD45E /* EventContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79D293F282AC907008FD45E /* EventContentView.swift */; };
 		F79D2943282C36C6008FD45E /* NumberBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79D2942282C36C6008FD45E /* NumberBadge.swift */; };
 		F7A26E0F280466BF004B0404 /* LatitudeLongitudeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A26E0E280466BF004B0404 /* LatitudeLongitudeButton.swift */; };
+		F7A6089830E15DA2008E5037 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A6089730E15DA2008E5037 /* DateExtensions.swift */; };
 		F7A7B6DE25D1DC6400DAB232 /* FormDefaultsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A7B6DD25D1DC6400DAB232 /* FormDefaultsViewController.swift */; };
 		F7A7B6F225DDA5BF00DAB232 /* MultiDropdownFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A7B6F125DDA5BF00DAB232 /* MultiDropdownFieldView.swift */; };
 		F7A82D5D2051C2560080A4E3 /* ObservationTableHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = F7A82D5C2051C2560080A4E3 /* ObservationTableHeaderView.m */; };
-		F7A8C1C91E953FAA005E3CCA /* Observation+Section.m in Sources */ = {isa = PBXBuildFile; fileRef = F7A8C1C81E953FAA005E3CCA /* Observation+Section.m */; };
+		F7A8C1C91E953FAA005E3CCA /* Observation+Section.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A8C1C81E953FAA005E3CCA /* Observation+Section.swift */; };
 		F7A94D6A18AD9CB000CB9EE0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A94D6918AD9CB000CB9EE0 /* Foundation.framework */; };
 		F7A94D6C18AD9CB000CB9EE0 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A94D6B18AD9CB000CB9EE0 /* CoreGraphics.framework */; };
 		F7A94D6E18AD9CB000CB9EE0 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A94D6D18AD9CB000CB9EE0 /* UIKit.framework */; };
@@ -926,7 +925,6 @@
 		F72D42302694B60300F9AC3B /* Mage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Mage.swift; sourceTree = "<group>"; };
 		F72D42342694B60300F9AC3B /* ObservationRoutes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ObservationRoutes.h; sourceTree = "<group>"; };
 		F72D42482694B60300F9AC3B /* RouteMethod.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RouteMethod.m; sourceTree = "<group>"; };
-		F72D42492694B60300F9AC3B /* NSString+Contains.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+Contains.h"; sourceTree = "<group>"; };
 		F72D424C2694B60300F9AC3B /* AttachmentRoutes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachmentRoutes.h; sourceTree = "<group>"; };
 		F72D42502694B60300F9AC3B /* ServerAuthentication.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ServerAuthentication.m; sourceTree = "<group>"; };
 		F72D42532694B60300F9AC3B /* ObservationImage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ObservationImage.swift; sourceTree = "<group>"; };
@@ -934,9 +932,7 @@
 		F72D425A2694B60300F9AC3B /* Canary.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Canary.swift; sourceTree = "<group>"; };
 		F72D425B2694B60300F9AC3B /* MagicalRecord+MAGE.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "MagicalRecord+MAGE.m"; sourceTree = "<group>"; };
 		F72D425E2694B60300F9AC3B /* User.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
-		F72D42612694B60300F9AC3B /* NSDate+display.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate+display.m"; sourceTree = "<group>"; };
 		F72D42652694B60300F9AC3B /* NotificationRequester.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NotificationRequester.h; sourceTree = "<group>"; };
-		F72D42672694B60300F9AC3B /* NSDate+Iso8601.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate+Iso8601.h"; sourceTree = "<group>"; };
 		F72D426B2694B60300F9AC3B /* MageSessionManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MageSessionManager.h; sourceTree = "<group>"; };
 		F72D426D2694B60300F9AC3B /* TaskSessionManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TaskSessionManager.h; sourceTree = "<group>"; };
 		F72D426E2694B60300F9AC3B /* SessionTask.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SessionTask.h; sourceTree = "<group>"; };
@@ -962,14 +958,13 @@
 		F72D42922694B60300F9AC3B /* Server.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Server.swift; sourceTree = "<group>"; };
 		F72D42942694B60300F9AC3B /* ObservationImportant.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ObservationImportant.swift; sourceTree = "<group>"; };
 		F72D42962694B60300F9AC3B /* AttachmentRoutes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentRoutes.m; sourceTree = "<group>"; };
-		F72D42982694B60300F9AC3B /* NSString+Contains.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+Contains.m"; sourceTree = "<group>"; };
+		F72D42982694B60300F9AC3B /* NSString+Contains.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "NSString+Contains.swift"; sourceTree = "<group>"; };
 		F72D429C2694B60300F9AC3B /* RouteMethod.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RouteMethod.h; sourceTree = "<group>"; };
 		F72D429D2694B60300F9AC3B /* ObservationRoutes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ObservationRoutes.m; sourceTree = "<group>"; };
 		F72D429E2694B60300F9AC3B /* UserUtility.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserUtility.swift; sourceTree = "<group>"; };
 		F72D42A22694B60300F9AC3B /* LocalAuthentication.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LocalAuthentication.h; sourceTree = "<group>"; };
 		F72D42A42694B60300F9AC3B /* MageServer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MageServer.swift; sourceTree = "<group>"; };
 		F72D42A52694B60300F9AC3B /* Authentication.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Authentication.h; sourceTree = "<group>"; };
-		F72D42A82694B60300F9AC3B /* NSDate+display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate+display.h"; sourceTree = "<group>"; };
 		F72D42A92694B60300F9AC3B /* Event.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
 		F72D42AB2694B60300F9AC3B /* Form.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Form.swift; sourceTree = "<group>"; };
 		F72D42AC2694B60300F9AC3B /* GeometryDeserializer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GeometryDeserializer.swift; sourceTree = "<group>"; };
@@ -980,7 +975,6 @@
 		F72D42BD2694B60300F9AC3B /* Layer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Layer.swift; sourceTree = "<group>"; };
 		F72D42BF2694B60300F9AC3B /* StaticLayer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StaticLayer.swift; sourceTree = "<group>"; };
 		F72D42C22694B60300F9AC3B /* NotificationRequester.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NotificationRequester.m; sourceTree = "<group>"; };
-		F72D42C52694B60300F9AC3B /* NSDate+Iso8601.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate+Iso8601.m"; sourceTree = "<group>"; };
 		F72D42C92694B60300F9AC3B /* GeometrySerializer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GeometrySerializer.swift; sourceTree = "<group>"; };
 		F72D42CA2694B60300F9AC3B /* preferences-sdk.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "preferences-sdk.plist"; sourceTree = "<group>"; };
 		F72D42CD2694B60300F9AC3B /* AttachmentPushService.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentPushService.m; sourceTree = "<group>"; };
@@ -1197,12 +1191,12 @@
 		F79D293F282AC907008FD45E /* EventContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventContentView.swift; sourceTree = "<group>"; };
 		F79D2942282C36C6008FD45E /* NumberBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberBadge.swift; sourceTree = "<group>"; };
 		F7A26E0E280466BF004B0404 /* LatitudeLongitudeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatitudeLongitudeButton.swift; sourceTree = "<group>"; };
+		F7A6089730E15DA2008E5037 /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtensions.swift; sourceTree = "<group>"; };
 		F7A7B6DD25D1DC6400DAB232 /* FormDefaultsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormDefaultsViewController.swift; sourceTree = "<group>"; };
 		F7A7B6F125DDA5BF00DAB232 /* MultiDropdownFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiDropdownFieldView.swift; sourceTree = "<group>"; };
 		F7A82D5B2051C2560080A4E3 /* ObservationTableHeaderView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ObservationTableHeaderView.h; sourceTree = "<group>"; };
 		F7A82D5C2051C2560080A4E3 /* ObservationTableHeaderView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ObservationTableHeaderView.m; sourceTree = "<group>"; };
-		F7A8C1C71E953FAA005E3CCA /* Observation+Section.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "Observation+Section.h"; sourceTree = "<group>"; };
-		F7A8C1C81E953FAA005E3CCA /* Observation+Section.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "Observation+Section.m"; sourceTree = "<group>"; };
+		F7A8C1C81E953FAA005E3CCA /* Observation+Section.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Observation+Section.swift"; sourceTree = "<group>"; };
 		F7A94D6618AD9CB000CB9EE0 /* MAGE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MAGE.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F7A94D6918AD9CB000CB9EE0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		F7A94D6B18AD9CB000CB9EE0 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
@@ -1919,8 +1913,7 @@
 				F7E0380B1992948A007CCF6C /* AttachmentCell.swift */,
 				F7481F0219A663B100E9C56D /* Edit */,
 				F770852E25915D61008903BA /* Fields */,
-				F7A8C1C71E953FAA005E3CCA /* Observation+Section.h */,
-				F7A8C1C81E953FAA005E3CCA /* Observation+Section.m */,
+				F7A8C1C81E953FAA005E3CCA /* Observation+Section.swift */,
 				F7C812EE25C3077700D4332B /* ObservationActionHandler.swift */,
 				F78391C225A4F4A000ED9C2D /* ObservationActionsDelegate.swift */,
 				F7C01CCF26619DEC002D7684 /* ObservationCompactView.swift */,
@@ -2104,12 +2097,7 @@
 				F72D426A2694B60300F9AC3B /* Networking */,
 				F72D42652694B60300F9AC3B /* NotificationRequester.h */,
 				F72D42C22694B60300F9AC3B /* NotificationRequester.m */,
-				F72D42A82694B60300F9AC3B /* NSDate+display.h */,
-				F72D42612694B60300F9AC3B /* NSDate+display.m */,
-				F72D42672694B60300F9AC3B /* NSDate+Iso8601.h */,
-				F72D42C52694B60300F9AC3B /* NSDate+Iso8601.m */,
-				F72D42492694B60300F9AC3B /* NSString+Contains.h */,
-				F72D42982694B60300F9AC3B /* NSString+Contains.m */,
+				F72D42982694B60300F9AC3B /* NSString+Contains.swift */,
 				F72D42822694B60300F9AC3B /* ObservationFetchService.swift */,
 				F72D42532694B60300F9AC3B /* ObservationImage.swift */,
 				F7DDF46C2746CABF00689550 /* ObservationPushDelegate.swift */,
@@ -2125,6 +2113,7 @@
 				F72D42BC2694B60300F9AC3B /* StoredPassword.h */,
 				F72D42772694B60300F9AC3B /* StoredPassword.m */,
 				F72D429E2694B60300F9AC3B /* UserUtility.swift */,
+				F7A6089730E15DA2008E5037 /* DateExtensions.swift */,
 			);
 			path = sdk;
 			sourceTree = "<group>";
@@ -3682,6 +3671,7 @@
 				F7489B3B27A1A31000A9E314 /* UserHeadingDisplay.swift in Sources */,
 				F7081DB82629BEA6004B89D4 /* CLCoordinate2DExtensions.swift in Sources */,
 				F74BDAD7302D1A4300F3E499 /* SettingsUseCaseModule.swift in Sources */,
+				F7A6089830E15DA2008E5037 /* DateExtensions.swift in Sources */,
 				F7DDF46D2746CABF00689550 /* ObservationPushDelegate.swift in Sources */,
 				F725E8EC3050B59A00C8DC3B /* StaticLayerDataFetchUseCase.swift in Sources */,
 				F7F4753B25B76925006634F7 /* ObservationFormTableViewCell.swift in Sources */,
@@ -3746,7 +3736,7 @@
 				F7489B3F27A2FE8100A9E314 /* StaticLayerMap.swift in Sources */,
 				F7D17C8922FA1F9600A77366 /* WMSTileOverlay.m in Sources */,
 				F795ED0524B8DFB80028FBFC /* LocationUtilities.swift in Sources */,
-				F72D430B2694B60300F9AC3B /* NSString+Contains.m in Sources */,
+				F72D430B2694B60300F9AC3B /* NSString+Contains.swift in Sources */,
 				F72D42EE2694B60300F9AC3B /* User.swift in Sources */,
 				F76FFBE6261D0D6900532330 /* ObservationBottomSheetView.swift in Sources */,
 				2F320B701BEBB90300C7F66C /* SignUpViewController.m in Sources */,
@@ -3782,7 +3772,6 @@
 				F7EBAEB82760F62000650F4F /* MainMageMapView.swift in Sources */,
 				F72D432A2694B60300F9AC3B /* ObservationCD.swift in Sources */,
 				2F4E10A7220DDC46001C9F12 /* FormDefaults.m in Sources */,
-				F72D42EF2694B60300F9AC3B /* NSDate+display.m in Sources */,
 				F72D42F52694B60300F9AC3B /* TaskSessionManager.m in Sources */,
 				F7813A8324632E9A003666ED /* TextFieldView.swift in Sources */,
 				F74F026025DF0280006BCF23 /* DisplaySettingsHeader.m in Sources */,
@@ -3801,7 +3790,6 @@
 				F71446ED249928AD005A5EC1 /* FeedItemCard.swift in Sources */,
 				F73607E226FA1256008CF824 /* BottomSheetView.swift in Sources */,
 				F7489B35278E29C300A9E314 /* CoordinateField.swift in Sources */,
-				F72D43232694B60300F9AC3B /* NSDate+Iso8601.m in Sources */,
 				F72D430E2694B60300F9AC3B /* ObservationRoutes.m in Sources */,
 				F7929C7623C66CD000396D11 /* BaseMapOverlay.swift in Sources */,
 				F7641CE4276D423A006225BA /* CanCreateObservation.swift in Sources */,
@@ -3923,7 +3911,7 @@
 				F7ED5D1A1FFE99DF007BD768 /* MapTypeTableViewCell.m in Sources */,
 				F7E40A6826939B4100E50E26 /* UserSummaryView.swift in Sources */,
 				046877FB1C6D121400967470 /* CacheOverlayUpdate.m in Sources */,
-				F7A8C1C91E953FAA005E3CCA /* Observation+Section.m in Sources */,
+				F7A8C1C91E953FAA005E3CCA /* Observation+Section.swift in Sources */,
 				F7E2970F1A8D0E3D000F62C6 /* UIBarButtonItem+IB.m in Sources */,
 				F7F475F725BF5348006634F7 /* PassThroughStackView.swift in Sources */,
 				F7C3DBA0207FECEB00154281 /* LocalLoginView.m in Sources */,

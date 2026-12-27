@@ -8,7 +8,7 @@
 
 #import <XCTest/XCTest.h>
 #import "StoredPassword.h"
-#import "NSDate+Iso8601.h"
+#import "MAGE-Swift.h"
 
 @interface StoredPasswordTests : XCTestCase
 

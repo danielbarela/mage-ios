@@ -12,7 +12,6 @@
 #import <CoreLocation/CoreLocation.h>
 #import "LocationService.h"
 #import "ObservationTableHeaderView.h"
-#import "NSDate+display.h"
 #import "UITableViewCell+Setting.h"
 #import <CoreText/CoreText.h>
 #import "MAGE-Swift.h"

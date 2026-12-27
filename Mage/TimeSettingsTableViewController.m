@@ -8,7 +8,7 @@
 
 #import "TimeSettingsTableViewController.h"
 #import "SettingsTableViewController.h"
-#import "NSDate+display.h"
+#import "MAGE-Swift.h"
 #import "ObservationTableHeaderView.h"
 #import "DisplaySettingsHeader.h"
 #import <MaterialComponents/MaterialContainerScheme.h>
